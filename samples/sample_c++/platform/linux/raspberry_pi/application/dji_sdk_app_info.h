@@ -35,11 +35,11 @@ extern "C" {
 /* Exported constants --------------------------------------------------------*/
 // ATTENTION: User must goto https://developer.dji.com/user/apps/#all to create your own dji sdk application, get dji sdk application
 // information then fill in the application information here.
-#define USER_APP_NAME               "your_app_name"
-#define USER_APP_ID                 "your_app_id"
-#define USER_APP_KEY                "your_app_key"
-#define USER_APP_LICENSE            "your_app_license"
-#define USER_DEVELOPER_ACCOUNT      "your_developer_account"
+#define USER_APP_NAME               "Test"
+#define USER_APP_ID                 "204579"
+#define USER_APP_KEY                "0bbdf7ea5e5ce23967de23702c90433"
+#define USER_APP_LICENSE            "OiXUAEw6S/ck2W0R1EkFNTlIipONByp/4LQzTGoc7F1N7pa2WGd1yQG+qQoq7fTfV1giqmRbHJFjuUTujgVJmGRJTQ5x9pMHTlsJMdszb86rL4xPShbRRcGopRMb2RAxBmQCX4YxQTMlLV54yAiFENsc7ySuNJoWhyL97EsBgO0i7AigaPQzyuM6DCkB8Zdb3DHHC/dAlq5YKgqUzXPQKztaPxFKT98GXZHaySK0TbAYkOq5p0tCIgoYD9Z0s/JgaVK2WyJRV53afD7ScZmAv7dBGxi/yAsXPdHaR0w3h/lrrzxpPovtt1wVROKVpgf+RLvh62Rb+HcwQ6ACVlt2Pg=="
+#define USER_DEVELOPER_ACCOUNT      "kasunkulasinghe3@gmail.com"
 #define USER_BAUD_RATE              "460800"
 
 /* Exported types ------------------------------------------------------------*/
